@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**BHAVITHAATLA09/BHAVITHAATLA09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Bhavitha 👋
 
-Here are some ideas to get you started:
+### Aspiring Software Developer | AI & Python Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student passionate about
+building real-world applications and AI-powered solutions.
+
+## 🚀 My Projects
+
+- FuturePulse AI – AI Future Demand Predictor
+- AI Student Study Assistant – AI-powered student assistant
+
+## 💻 Technical Skills
+
+- Python
+- Java
+- Machine Learning
+- Generative AI
+- LangChain
+- LangGraph
+- Streamlit
+- Git & GitHub
+- AWS Basics
+
+## 🎯 Career Goal
+
+Aspiring to become a Software Developer and
+contribute to innovative technology projects.
+
+## 📫 Connect With Me
+
+GitHub: https://github.com/BHAVITHAATLA09
